@@ -1,0 +1,21 @@
+# ROS 工作区构建产物
+build/
+devel/
+install/
+/log/
+
+# Python 虚拟环境与缓存
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+
+# 本地工具与系统文件
+.DS_Store
+Thumbs.db
+
+# 仅提交 GO2 相关描述，其他 Unitree 机型模型体积较大且不属于本实验核心。
+unitree_ws/src/unitree_ros/robots/*
+!unitree_ws/src/unitree_ros/robots/go2_description/
+!unitree_ws/src/unitree_ros/robots/go2_description/**
+unitree_ws/src/unitree_ros/unitree_ros_to_real/
